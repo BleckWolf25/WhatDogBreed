@@ -38,7 +38,7 @@ test.describe('Application Navigation', () => {
 
     const samples = ['Golden', 'Shepherd', 'Labrador', 'Husky'];
     for (const sample of samples) {
-      await page.getByRole('button', { name: sample }).click();
+      await page.getByRole('button', { name: sample, exact: true }).click();
       await expect(page.getByRole('heading', { name: 'Review before you scan' })).toBeVisible();
 
       const preview = page.getByAltText('Selected dog preview');
