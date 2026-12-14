@@ -12,7 +12,7 @@
  * verifies HTTP 200 statuses, checks page title rendering, and tests header link interactivity.
  *
  * @since 05/08/2026
- * @updated 21/11/2026
+ * @updated 14/12/2026
  */
 // ---------- IMPORTS
 import { test, expect } from '@playwright/test';
@@ -38,7 +38,7 @@ test.describe('Application Navigation', () => {
 
     const samples = ['Golden', 'Shepherd', 'Labrador', 'Husky'];
     for (const sample of samples) {
-      await page.getByRole('button', { name: sample }).click();
+      await page.getByRole('button', { name: sample, exact: true }).click();
       await expect(page.getByRole('heading', { name: 'Review before you scan' })).toBeVisible();
 
       const preview = page.getByAltText('Selected dog preview');
