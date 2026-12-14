@@ -12,7 +12,7 @@
  * verifies HTTP 200 statuses, checks page title rendering, and tests header link interactivity.
  *
  * @since 05/08/2026
- * @updated 21/11/2026
+ * @updated 14/12/2026
  */
 // ---------- IMPORTS
 import { test, expect } from '@playwright/test';
