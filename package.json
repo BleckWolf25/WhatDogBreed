@@ -60,7 +60,7 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "@google/genai": "^2.32.0",
+    "@google/genai": "^3.9.0",
     "@google/generative-ai": "^0.24.1",
     "@lucide/svelte": "^1.91.0",
     "@svelteuidev/composables": "^0.15.7",
